@@ -141,8 +141,8 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 # Telegram Bot Configuration
 # =============================================================================
 
-TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "8854412282:AAGu78Xh4loCYXgAZ8pBxXSKk0lDxkzQ6uo")
+TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 
 # The public HTTPS URL where Telegram will send webhook updates.
 # Example: https://your-domain.com or https://abc123.ngrok-free.app
-TELEGRAM_WEBHOOK_URL = os.getenv("TELEGRAM_WEBHOOK_URL", "https://993b-88-253-47-66.ngrok-free.app")
+TELEGRAM_WEBHOOK_URL = os.getenv("TELEGRAM_WEBHOOK_URL", "")
